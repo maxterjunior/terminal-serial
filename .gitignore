@@ -1,0 +1,25 @@
+# Binaries
+*.exe
+*.exe~
+*.out
+
+# Build artifacts
+/dist/
+/build/
+
+# Go workspace
+go.work
+go.work.sum
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Claude Code internal
+.claude/
